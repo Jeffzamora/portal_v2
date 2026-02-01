@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>devzamora tech | Cambiando al mundo</title>
+  <meta name="description" content="devzamora tech ayuda a emprendedores, pymes y startups a entrar al mundo de la tecnología con sistemas web, automatización, APIs y apps móviles." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0b1020" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="assets/css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Topbar -->
+  <div class="topbar py-2">
+    <div class="container d-flex justify-content-between align-items-center small">
+      <div class="d-flex gap-3 align-items-center flex-wrap">
+        <span><i class="bi bi-globe2 me-1"></i> devzamora.com</span>
+        <a class="topbar-link" href="mailto:contacto@devzamora.com"><i class="bi bi-envelope me-1"></i> contacto@devzamora.com</a>
+        <a class="topbar-link" href="https://wa.me/15000000000" target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp me-1"></i> WhatsApp
+        </a>
+      </div>
+      <div class="d-flex gap-2">
+        <a class="icon-btn" href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a class="icon-btn" href="mailto:contacto@devzamora.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+        <a class="icon-btn" href="https://wa.me/15000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white sticky-top border-bottom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <span class="brand-badge">DZ</span>
+        <span class="fw-bold">devzamora <span class="text-primary">tech</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tecnologias">Tecnologías</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary btn-sm px-3" href="#contacto">
+              <i class="bi bi-lightning-charge me-1"></i> Cotizar
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <div class="badge-pill mb-3">
+            <i class="bi bi-stars me-2"></i>
+            Cambiando al mundo
+          </div>
+
+          <h1 class="display-5 fw-bold lh-sm mb-3">
+            Tecnología real para <span class="text-primary">pymes</span> y <span class="text-primary">startups</span>.
+          </h1>
+
+          <p class="lead text-muted mb-4">
+            En <strong>devzamora tech</strong> ayudamos a emprendedores a dar el salto digital: convertimos procesos manuales en sistemas
+            que controlan ventas, inventario, caja, compras, gastos y operaciones. Creamos <strong>APIs</strong>, <strong>paneles administrativos</strong>
+            y <strong>apps móviles</strong> que reducen errores, optimizan tareas y mejoran la toma de decisiones.
+          </p>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-primary btn-lg" href="#contacto">
+              <i class="bi bi-chat-square-text me-2"></i> Solicitar cotización
+            </a>
+            <a class="btn btn-outline-dark btn-lg" href="#proyectos">
+              <i class="bi bi-grid-1x2 me-2"></i> Ver proyectos
+            </a>
+          </div>
+
+          <div class="hero-metrics mt-4">
+            <div class="metric">
+              <div class="metric-title">Enfoque</div>
+              <div class="metric-value">Automatización</div>
+            </div>
+            <div class="metric">
+              <div class="metric-title">Entrega</div>
+              <div class="metric-value">Producción</div>
+            </div>
+            <div class="metric">
+              <div class="metric-title">Soporte</div>
+              <div class="metric-value">Escalable</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-card">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div>
+                <div class="small text-muted">Servicios adicionales</div>
+                <div class="h5 mb-0 fw-bold">Dominio & Correo empresarial</div>
+              </div>
+              <span class="status-dot" title="Disponible"></span>
+            </div>
+
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="kpi">
+                  <div class="kpi-icon"><i class="bi bi-at"></i></div>
+                  <div>
+                    <div class="kpi-title">Email corporativo</div>
+                    <div class="kpi-value">tu@empresa.com</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="kpi">
+                  <div class="kpi-icon"><i class="bi bi-globe"></i></div>
+                  <div>
+                    <div class="kpi-title">Dominio</div>
+                    <div class="kpi-value">empresa.com</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="mini-chart">
+                  <div class="mini-chart-header">
+                    <span class="fw-semibold">Tu marca profesional</span>
+                    <span class="text-muted small">Listo para crecer</span>
+                  </div>
+                  <div class="bars">
+                    <span style="height: 35%"></span>
+                    <span style="height: 55%"></span>
+                    <span style="height: 45%"></span>
+                    <span style="height: 75%"></span>
+                    <span style="height: 65%"></span>
+                    <span style="height: 90%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <hr class="my-4" />
+            <div class="d-flex gap-2">
+              <a class="btn btn-outline-primary w-100" href="#servicios"><i class="bi bi-tools me-2"></i>Servicios</a>
+              <a class="btn btn-primary w-100" href="#contacto"><i class="bi bi-send me-2"></i>Contactar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave"></div>
+  </header>
+
+  <!-- Servicios -->
+  <section id="servicios" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="fw-bold">Servicios</h2>
+        <p class="text-muted mb-0">
+          Implementamos tecnología con enfoque en productividad: control, automatización y visibilidad.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card feature-card h-100">
+            <div class="card-body">
+              <div class="feature-icon"><i class="bi bi-window"></i></div>
+              <h5 class="fw-bold">Sistemas Web (Admin)</h5>
+              <p class="text-muted">Panel administrativo con AdminLTE/Bootstrap: caja, inventario, compras, ventas, gastos y reportes.</p>
+              <ul class="small text-muted mb-0">
+                <li>Roles y permisos</li>
+                <li>Auditoría y trazabilidad</li>
+                <li>Reportes y KPIs</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card feature-card h-100">
+            <div class="card-body">
+              <div class="feature-icon"><i class="bi bi-diagram-3"></i></div>
+              <h5 class="fw-bold">APIs Seguras</h5>
+              <p class="text-muted">Backend en PHP puro/Laravel o Python/Django, con REST API para web y móvil.</p>
+              <ul class="small text-muted mb-0">
+                <li>JWT / sesión</li>
+                <li>Buenas prácticas</li>
+                <li>Escalable</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card feature-card h-100">
+            <div class="card-body">
+              <div class="feature-icon"><i class="bi bi-phone"></i></div>
+              <h5 class="fw-bold">Apps Móviles (Flutter)</h5>
+              <p class="text-muted">Apps Android/iOS para operación diaria: tareas, pedidos, inventario y seguimiento.</p>
+              <ul class="small text-muted mb-0">
+                <li>Flutter</li>
+                <li>Multiusuario</li>
+                <li>Integración API</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card feature-card h-100">
+            <div class="card-body">
+              <div class="feature-icon"><i class="bi bi-gear"></i></div>
+              <h5 class="fw-bold">Optimización de tareas</h5>
+              <p class="text-muted">Automatizamos procesos para reducir tiempo y errores: flujos, reglas y notificaciones.</p>
+              <ul class="small text-muted mb-0">
+                <li>Automatización</li>
+                <li>Alertas</li>
+                <li>Integraciones</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card feature-card h-100">
+            <div class="card-body">
+              <div class="feature-icon"><i class="bi bi-globe"></i></div>
+              <h5 class="fw-bold">Dominio & Correo empresarial</h5>
+              <p class="text-muted">Te ayudamos a registrar tu dominio y configurar correos corporativos para tu marca.</p>
+              <ul class="small text-muted mb-0">
+                <li>empresa.com</li>
+                <li>tu@empresa.com</li>
+                <li>Configuración DNS / SPF / DKIM</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card feature-card h-100">
+            <div class="card-body">
+              <div class="feature-icon"><i class="bi bi-clipboard-data"></i></div>
+              <h5 class="fw-bold">Dashboards y Reportes</h5>
+              <p class="text-muted">Paneles claros para controlar el negocio: KPIs, exportación, alertas y seguimiento.</p>
+              <ul class="small text-muted mb-0">
+                <li>Tablas y filtros</li>
+                <li>Exportación</li>
+                <li>Alertas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Tecnologías -->
+  <section id="tecnologias" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="fw-bold">Tecnologías</h2>
+        <p class="text-muted mb-0">Stack moderno y práctico para pymes y startups.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card tech-card h-100">
+            <div class="card-body">
+              <h5 class="fw-bold mb-3"><i class="bi bi-server me-2"></i>Backend</h5>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">PHP (puro)</span>
+                <span class="chip">Laravel</span>
+                <span class="chip">Python</span>
+                <span class="chip">Django</span>
+                <span class="chip">REST API</span>
+                <span class="chip">MySQL / MariaDB</span>
+              </div>
+              <p class="text-muted mt-3 mb-0">Arquitectura limpia, seguridad, rendimiento y mantenimiento.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card tech-card h-100">
+            <div class="card-body">
+              <h5 class="fw-bold mb-3"><i class="bi bi-display me-2"></i>Frontend</h5>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">AJAX</span>
+                <span class="chip">Bootstrap</span>
+                <span class="chip">AdminLTE</span>
+              </div>
+              <p class="text-muted mt-3 mb-0">UI productiva: paneles, tablas, filtros, modales y formularios.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-12">
+          <div class="card tech-card">
+            <div class="card-body">
+              <h5 class="fw-bold mb-3"><i class="bi bi-phone me-2"></i>Mobile</h5>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">Flutter</span>
+                <span class="chip">Android</span>
+                <span class="chip">iOS</span>
+                <span class="chip">Notificaciones</span>
+              </div>
+              <p class="text-muted mt-3 mb-0">Apps conectadas a API, multiusuario y listas para escalar.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Proceso -->
+  <section id="proceso" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="fw-bold">Cómo trabajamos</h2>
+        <p class="text-muted mb-0">Corto, claro y con control.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card h-100">
+            <div class="step-num">1</div>
+            <h6 class="fw-bold mt-3">Diagnóstico</h6>
+            <p class="text-muted small mb-0">Definimos el problema, alcance y el impacto real en productividad.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card h-100">
+            <div class="step-num">2</div>
+            <h6 class="fw-bold mt-3">Diseño</h6>
+            <p class="text-muted small mb-0">Módulos, roles, flujo y prototipo de panel.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card h-100">
+            <div class="step-num">3</div>
+            <h6 class="fw-bold mt-3">Desarrollo</h6>
+            <p class="text-muted small mb-0">API + panel + pruebas + seguridad + iteraciones.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card h-100">
+            <div class="step-num">4</div>
+            <h6 class="fw-bold mt-3">Producción</h6>
+            <p class="text-muted small mb-0">Deploy, soporte, mejoras y escalabilidad.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="proyectos" class="section section-alt">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 section-head">
+        <div>
+          <h2 class="fw-bold mb-1">Proyectos en el portafolio</h2>
+          <p class="text-muted mb-0">Paneles cargados por AJAX.</p>
+        </div>
+        <div class="d-flex gap-2">
+          <button id="btnRefreshProjects" class="btn btn-outline-primary btn-sm">
+            <i class="bi bi-arrow-repeat me-1"></i> Actualizar
+          </button>
+          <a class="btn btn-primary btn-sm" href="#contacto">
+            <i class="bi bi-plus-circle me-1"></i> Quiero un proyecto
+          </a>
+        </div>
+      </div>
+
+      <div id="projectsState" class="alert alert-info d-none" role="alert"></div>
+      <div class="row g-4" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-5">
+          <div class="contact-card h-100">
+            <h3 class="fw-bold mb-2">Contacta a devzamora tech</h3>
+            <p class="text-muted">
+              Te respondemos con una ruta clara: módulos, tecnologías y entregables.
+            </p>
+
+            <div class="d-grid gap-2 mt-4">
+              <a class="btn btn-outline-dark" href="mailto:contacto@devzamora.com">
+                <i class="bi bi-envelope me-2"></i> contacto@devzamora.com
+              </a>
+              <a class="btn btn-outline-success" href="https://wa.me/15000000000" target="_blank" rel="noopener">
+                <i class="bi bi-whatsapp me-2"></i> WhatsApp
+              </a>
+              <a class="btn btn-outline-primary" href="https://facebook.com/" target="_blank" rel="noopener">
+                <i class="bi bi-facebook me-2"></i> Facebook
+              </a>
+            </div>
+
+            <hr class="my-4" />
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card shadow-sm h-100">
+            <div class="card-body p-4">
+              <h5 class="fw-bold mb-3">Solicitar cotización</h5>
+
+              <form id="contactForm" novalidate>
+                <!-- Anti-bot hidden fields -->
+                <input type="hidden" name="_dz_token" id="dzToken" />
+                <input type="hidden" name="_dz_ts" id="dzTs" />
+                <!-- Honeypot (bots lo llenan) -->
+                <div class="dz-hp" aria-hidden="true">
+                  <label>Deja este campo vacío</label>
+                  <input name="_dz_company" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Nombre</label>
+                    <input name="nombre" class="form-control" placeholder="Tu nombre" required />
+                    <div class="invalid-feedback">Ingresa tu nombre.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input name="email" type="email" class="form-control" placeholder="correo@empresa.com" required />
+                    <div class="invalid-feedback">Ingresa un email válido.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Teléfono / WhatsApp</label>
+                    <input name="telefono" class="form-control" placeholder="+1 ..." />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Tipo de proyecto</label>
+                    <select name="tipo" class="form-select" required>
+                      <option value="" selected>Selecciona...</option>
+                      <option>Sistema Web (Admin)</option>
+                      <option>API (PHP/Python)</option>
+                      <option>App Flutter</option>
+                      <option>Automatización</option>
+                      <option>Dominio & Correo empresarial</option>
+                    </select>
+                    <div class="invalid-feedback">Selecciona un tipo de proyecto.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Mensaje</label>
+                    <textarea name="mensaje" class="form-control" rows="4" placeholder="Describe tu necesidad" required></textarea>
+                    <div class="invalid-feedback">Escribe un mensaje.</div>
+                  </div>
+                </div>
+
+                <div class="d-flex gap-2 align-items-center mt-3">
+                  <button id="btnSend" class="btn btn-primary" type="submit">
+                    <span class="btn-text"><i class="bi bi-send me-2"></i>Enviar</span>
+                    <span class="btn-loading d-none"><span class="spinner-border spinner-border-sm me-2" role="status"></span>Enviando...</span>
+                  </button>
+                  <div id="formMsg" class="small"></div>
+                </div>
+              </form>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer border-top">
+    <div class="container py-4">
+      <div class="row g-3 align-items-center">
+        <div class="col-md-6">
+          <div class="fw-bold">devzamora tech</div>
+          <div class="text-muted small">Cambiando al mundo • devzamora.com</div>
+        </div>
+        <div class="col-md-6">
+          <div class="d-flex gap-2 justify-content-md-end">
+            <a class="btn btn-sm btn-outline-primary" href="https://facebook.com/" target="_blank" rel="noopener"><i class="bi bi-facebook me-1"></i>Facebook</a>
+            <a class="btn btn-sm btn-outline-dark" href="mailto:contacto@devzamora.com"><i class="bi bi-envelope me-1"></i>Email</a>
+            <a class="btn btn-sm btn-outline-success" href="https://wa.me/15000000000" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
